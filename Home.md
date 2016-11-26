@@ -24,5 +24,7 @@
 ###### Volume Density Optical Model
        • Usually the transfer functions are given as a linear or piecewise linear function, or as a lookup table.
 
-#### [Transfer Functions for Direct Volume Rendering](https://www.cs.purdue.edu/homes/cs530/slides/9_Transfer_Functions.pdf)
+#### [8. Transfer Functions for Direct Volume Rendering](https://www.cs.purdue.edu/homes/cs530/slides/9_Transfer_Functions.pdf)
+
+###### Get raw value, then transfer function, then we get color value and opacity value.
 
