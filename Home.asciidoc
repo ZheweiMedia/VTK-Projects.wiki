@@ -1,6 +1,10 @@
-Welcome to the VTK-Projects wiki!
+## Welcome to the VTK-Projects wiki!
 
-_______
-some thing at here
+#### Note book about useful links:
 
-_______
+     Volume Readering:
+• Images (2D) → curves
+• Volumes (3D) → surfaces
+• Marching cubes (Lorensen & Cline 87)
+• Triangulated surface at a given isovalue
+
